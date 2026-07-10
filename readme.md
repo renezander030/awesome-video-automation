@@ -51,6 +51,7 @@ Generate footage or whole videos from prompts, scripts, or long-form source.
 - [ShortGPT](https://github.com/RayVentura/ShortGPT) ![stars](https://img.shields.io/github/stars/RayVentura/ShortGPT?style=flat&label=%E2%98%85&color=2b3137) — Framework automating Shorts/TikTok: scripting, footage sourcing, voiceover, and editing. `Python`
 - [AI-Youtube-Shorts-Generator](https://github.com/SamurAIGPT/AI-Youtube-Shorts-Generator) ![stars](https://img.shields.io/github/stars/SamurAIGPT/AI-Youtube-Shorts-Generator?style=flat&label=%E2%98%85&color=2b3137) — Open alternative to Opus Clip: turns long-form into highlight Shorts. `Python`
 - [ComfyUI-VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) ![stars](https://img.shields.io/github/stars/Kosinkadink/ComfyUI-VideoHelperSuite?style=flat&label=%E2%98%85&color=2b3137) — ComfyUI nodes for video I/O (load/combine frames, batched video workflows). `Python`
+- [YumCut](https://github.com/IgorShadurin/app.yumcut.com) ![stars](https://img.shields.io/github/stars/IgorShadurin/app.yumcut.com?style=flat&label=%E2%98%85&color=2b3137) — Self-hosted pipeline and API for scripts, voiceovers, visuals, captions, and vertical videos. `TypeScript`
 
 ## FFmpeg wrappers & pipelines
 
