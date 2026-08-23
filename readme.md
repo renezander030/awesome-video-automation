@@ -88,7 +88,7 @@ Full editors that are open source and scriptable (project files you can generate
 
 ## Contributing
 
-Contributions are very welcome! Please read the [contribution guidelines](contributing.md) first. In short: one tool per pull request, it must be genuinely usable from code/CLI/API, keep the description factual and under ~120 characters, and put it in the right category alphabetically (the maintainer's own tool aside).
+Contributions are very welcome! Please read the [contribution guidelines](contributing.md) first. In short: one tool per pull request, it must be genuinely usable from code/CLI/API, keep the description factual and under ~120 characters, and put it in the right category (sections are in curated order, not alphabetical). Self-submissions are fine if you disclose them; bulk cross-list campaign PRs are closed on sight.
 
 ## License
 

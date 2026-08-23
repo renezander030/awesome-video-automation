@@ -13,11 +13,38 @@ A tool does **not** belong if it is:
 - A paid SaaS with no developer-facing automation.
 - Duplicative of an entry already on the list.
 
+## Maintenance bar
+
+There is **no minimum star count and no minimum repo age**. Good tools in this space are
+often new, and popular repos are often manual GUIs that don't belong here anyway. What an
+entry needs is to be usable *today*:
+
+- A commit in the last 12 months, **or** a tagged release / published package.
+- Something a developer can actually run: a CLI, an installable package, an API, or
+  documented scripting entry points.
+- Install instructions that work. If the README's setup steps are wrong, it isn't ready.
+
+Older projects that no longer meet the first point can still be listed if they remain
+widely referenced — with an explicit deprecation note, as described above.
+
+## Submitting a project you work on
+
+Self-submissions are welcome — plenty of good tools get listed by the people who built
+them. Two conditions:
+
+- **Disclose it** in the PR body ("I maintain this" / "submitting on behalf of X").
+- **One entry per project, ever.** Not one per category, not one per related repo.
+
+Submissions that are part of a bulk cross-list campaign — the same entry opened against
+many awesome lists in a batch — will be closed regardless of the tool's quality. This list
+is curated, not indexed.
+
 ## How to add a tool
 
 1. Fork this repo and edit [`readme.md`](readme.md).
 2. Add **one tool per pull request**.
-3. Use this exact format, placed in the correct section, alphabetically:
+3. Use this exact format, placed in the correct section. Sections are in curated order,
+   not alphabetical — put the entry where it reads sensibly and the maintainer may move it:
 
    ```
    - [name](https://github.com/owner/repo) ![stars](https://img.shields.io/github/stars/owner/repo?style=flat&label=%E2%98%85&color=2b3137) — Factual one-line description under ~120 characters. `Language`
