@@ -40,6 +40,7 @@ Code-first frameworks where the timeline *is* the source code.
 - [Diffusion Studio core](https://github.com/diffusionstudio/core) ![stars](https://img.shields.io/github/stars/diffusionstudio/core?style=flat&label=%E2%98%85&color=2b3137) — Browser video-compositing engine on WebCodecs (no wasm/ffmpeg); edit video with code. *(Active line is the `@diffusionstudio/core-v4` npm package.)* `TypeScript`
 - [editly](https://github.com/mifi/editly) ![stars](https://img.shields.io/github/stars/mifi/editly?style=flat&label=%E2%98%85&color=2b3137) — Declarative CLI + JS API for spec-driven clips and transitions. *(Low recent activity.)* `JavaScript`
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) ![stars](https://img.shields.io/github/stars/Orkas-AI/Orkas-VideoStudio?style=flat&label=%E2%98%85&color=2b3137) — Agent-driven CLI and MCP toolkit for editable JSON timelines and automatic video assembly. `TypeScript`
+- [HyperFrames](https://github.com/heygen-com/hyperframes) ![stars](https://img.shields.io/github/stars/heygen-com/hyperframes?style=flat&label=%E2%98%85&color=2b3137) — HeyGen's open-source AI video editor: HTML, CSS and seekable animations (GSAP, Lottie, Three.js) rendered to deterministic MP4 with headless Chrome and FFmpeg; driven from a CLI or by coding agents through skills.
 - [Cavalry](https://cavalry.scenegroup.co) — Scriptable 2D motion-graphics app with a JS API + headless render for data-driven batch assets. *(Proprietary, closed-source.)*
 
 ## AI video generation
