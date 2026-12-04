@@ -63,6 +63,7 @@ Drive FFmpeg from a higher-level API, or automate cut/transcode pipelines.
 - [auto-editor](https://github.com/WyattBlue/auto-editor) ![stars](https://img.shields.io/github/stars/WyattBlue/auto-editor?style=flat&label=%E2%98%85&color=2b3137) — Auto-edits video by cutting silence/inactivity; scriptable CLI. `Python`
 - [ffmpeg-concat](https://github.com/transitive-bullshit/ffmpeg-concat) ![stars](https://img.shields.io/github/stars/transitive-bullshit/ffmpeg-concat?style=flat&label=%E2%98%85&color=2b3137) — Concatenate videos with GL transitions via FFmpeg; CLI + Node API. `JavaScript`
 - [node-fluent-ffmpeg](https://github.com/fluent-ffmpeg/node-fluent-ffmpeg) ![stars](https://img.shields.io/github/stars/fluent-ffmpeg/node-fluent-ffmpeg?style=flat&label=%E2%98%85&color=2b3137) — Fluent Node.js API to FFmpeg. *(Archived May 2025 — listed because many guides still link it; prefer alternatives for new work.)* `JavaScript`
+- [PennyCompute](https://pennycompute.com) — Prepaid HTTP API for FFmpeg transcode, Remotion renders, and MiniMax H3 clips. *(Hosted, proprietary.)*
 
 ## Captioning, subtitles & transcription
 
